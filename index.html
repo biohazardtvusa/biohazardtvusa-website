@@ -44,7 +44,31 @@
 .email-signup-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}.email-signup-form label{display:block;margin:14px 0 8px;font-weight:700}.email-signup-form .email-consent{display:flex;align-items:flex-start;gap:12px;font-size:14px;font-weight:400;line-height:1.65;margin:20px 0}.email-signup-form .email-consent input{flex:0 0 20px;width:20px;height:20px;margin:4px 0 0;accent-color:var(--gold)}.email-signup-form .signup-trap{display:none}.email-signup-form button{margin-top:4px}.email-signup-form button:disabled{opacity:.65;cursor:wait}.email-signup-form a{color:var(--gold)}#email-signup-status{min-height:1.6em}#email-signup-status[data-state="error"]{color:#ffb7b7}#email-signup-status[data-state="success"]{color:var(--gold)}@media(max-width:700px){.email-signup-grid{grid-template-columns:1fr;gap:20px}.email-signup-form .btn{width:100%;white-space:normal}}
 .hero h1 .hero-brand-name{display:block;font-size:clamp(18px,2.4vw,26px);line-height:1.3;letter-spacing:.025em;color:var(--cream);margin-bottom:10px;overflow-wrap:anywhere}
 #email-updates{scroll-margin-top:130px}
-</style><meta property="og:locale" content="en_US" />
+</style>
+<style>
+.plan-grid{align-items:stretch}
+.plan-card{display:flex;flex-direction:column;gap:8px;border-color:#8b6d32}
+.plan-card h3{margin:0;color:var(--gold);font-size:clamp(23px,3vw,30px)}
+.plan-card .plan-price{color:var(--gold);font-size:clamp(36px,5vw,52px);font-weight:900;line-height:1.1}
+.plan-card .plan-price span{color:var(--muted);font-size:16px;font-weight:700}
+.plan-card p{margin-bottom:4px;color:var(--muted)}
+.plan-card.supreme-plan{border-color:#4e83d8;background:linear-gradient(150deg,#13213b,#17171d 62%)}
+.supreme-plan h3,.supreme-plan .plan-price{color:#b8d5ff}
+.plan-table-wrap{overflow-x:auto;margin-top:12px}
+.plan-table{width:100%;min-width:390px;border-collapse:collapse;font-size:14px}
+.plan-table caption{padding-bottom:8px;text-align:left;font-weight:800;color:var(--cream)}
+.plan-table th,.plan-table td{padding:10px;border:1px solid #524330;text-align:right}
+.plan-table th:first-child,.plan-table td:first-child{text-align:left}
+.plan-table th{background:#201b16;color:var(--gold)}
+.supreme-plan .plan-table th{background:#142b4b;color:#b8d5ff}
+.plan-calculator{max-width:900px;margin:24px auto 0}
+.plan-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.plan-controls label{margin:0}
+.plan-controls select{width:100%;margin-top:7px;padding:13px;border:1px solid #806637;border-radius:9px;background:#171717;color:#fff}
+#plan-summary{min-height:1.5em}
+@media(max-width:700px){.plan-grid,.plan-controls{grid-template-columns:1fr}.plan-table{min-width:0;font-size:12px}.plan-table th,.plan-table td{padding:8px 4px;white-space:nowrap}}
+</style>
+<meta property="og:locale" content="en_US" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -80,10 +104,10 @@
     {
       "@type": "Service",
       "@id": "https://biohazardtvusa.com/#live-tv",
-      "name": "BIOHAZARDTVUSA Live TV",
-      "serviceType": "Live TV streaming service",
+      "name": "BIOHAZARDTVUSA Gold and Supreme Live TV Plans",
+      "serviceType": "Live TV streaming service with two plan options",
       "url": "https://biohazardtvusa.com/#gold",
-      "description": "Live TV plans starting at $20 per month for one simultaneous connection, with cable entertainment, live sports and movie channels on compatible Android and Apple devices.",
+      "description": "BIOHAZARD GOLD starts at $20 per month for one simultaneous connection. BIOHAZARD SUPREME starts at $35 per month, includes three simultaneous connections and Premium VOD. Six-month prepaid pricing is five monthly payments for six months of service. Channel and device availability vary.",
       "provider": {
         "@id": "https://biohazardtvusa.com/#organization"
       }
@@ -122,26 +146,82 @@
 </section>
 <section class="wrap start-guide" aria-labelledby="start-heading"><h2 id="start-heading">Getting started is simple.</h2><div class="grid"><article class="tile"><h3>1. Check your device</h3><p>Tell us what you use to stream so we can confirm compatibility.</p></article><article class="tile"><h3>2. Choose your connections</h3><p>One connection means one simultaneous stream. Pick the live TV plan that fits your screens.</p></article><article class="tile"><h3>3. Ask about activation</h3><p>Message us on WhatsApp Business to confirm programming, pricing and next steps.</p></article></div></section>
 <section class="wrap" id="live"><div class="eyebrow">01 / Live entertainment</div><h2>Our Live TV Service</h2><p class="intro"><strong style="color:var(--gold);font-weight:900">WE OFFER LIVE TV SERVICE.</strong></p><p class="intro">Cable favorites, live sports, premium movies and PPV events. Ask us about the current channel lineup, local market coverage and supported packages before ordering.</p><div class="grid"><article class="tile"><div class="symbol">▣</div><h3>Cable &amp; Entertainment</h3><p><strong style="color:var(--gold)">CUT THE EXPENSIVE CABLE CORD.</strong></p><p>BiohazardTvUSA brings you major cable channels, including local options in most major markets.</p></article><article class="tile"><div class="symbol">◉</div><h3>Live Sports</h3><p><strong style="color:var(--gold)">NEVER MISS SEEING YOUR TEAM PLAY.</strong></p><p>Major sports channels, premium sports packages and sports pay-per-view events. Follow your favorite teams, leagues and big matchups.</p></article><article class="tile"><div class="symbol">▶</div><h3>Movies &amp; Events</h3><p><strong style="color:var(--gold)">PREMIUM MOVIES. MAJOR EVENTS.</strong></p><p>Premium cable movie channels, plus event pay-per-views—bringing movie nights and big-event entertainment to your screen.</p></article></div></section>
-<section class="band" id="gold"><div class="wrap"><div class="eyebrow">02 / Live TV pricing</div><h2>BIOHAZARDTVUSA Live TV Plans</h2><p class="intro">Start with one simultaneous live-TV connection for $20/month. Each additional connection is $10/month. One connection means one screen streaming at a time.</p><div class="pricecard"><div class="eyebrow">Starting at</div><div class="amount">$20<span style="font-size:19px"> / month</span></div><p>Includes 1 simultaneous live-TV connection. Each additional connection is $10/month.</p><label for="connections">How many simultaneous connections?</label><div class="stepper"><button aria-label="Remove connection" id="minus" type="button">−</button><output aria-live="polite" id="connections">1</output><button aria-label="Add connection" id="plus" type="button">+</button></div><div class="prices"><div><span class="small">Monthly total</span><strong id="monthly">$20</strong></div><div><span class="small">Six-month prepaid total</span><strong id="six">$100</strong><span class="small">Pay for 5 months, get month 6 free</span></div></div><a class="btn" href="https://wa.me/message/OW6W63FGRLMHJ1" id="plan-contact" rel="noopener noreferrer" target="_blank">Ask About Live TV on WhatsApp ↗</a><p class="fine" style="margin-top:15px">Connection counts refer to simultaneous streams. Confirm plan details and availability before ordering.</p></div>
-<div class="pricecard" style="margin-top:24px">
-<h3>Calculate your live TV price</h3><p class="small">Choose your simultaneous connections and service term. This calculator totals live TV only; optional devices and VOD setup are separate.</p>
-
-<label for="pkg-connections">Live TV connections</label>
-<select id="pkg-connections" style="width:100%;padding:13px;border-radius:9px;background:#171717;color:#fff;border:1px solid #806637;margin:9px 0 17px">
-<option value="1">1 connection — $20/month</option><option value="2">2 connections — $30/month</option>
-<option value="3">3 connections — $40/month</option><option value="4">4 connections — $50/month</option>
-<option value="5">5 connections — $60/month</option>
-</select>
-<label for="pkg-term">Service term</label>
-<select id="pkg-term" style="width:100%;padding:13px;border-radius:9px;background:#171717;color:#fff;border:1px solid #806637;margin:9px 0 17px">
-<option value="1">Monthly</option><option value="5">6 months prepaid — pay for 5, get 1 free</option>
-</select>
-<p aria-live="polite" id="pkg-breakdown">Live TV: $20 for 1 month · 1 simultaneous connection</p>
-<p class="estimate-label">Live TV service total</p><div aria-live="polite" class="amount" id="pkg-total">$20</div>
-<p class="small">Live TV service only, excluding applicable taxes. Optional hardware ($80) or VOD setup ($25) is not included in this total. Confirm compatibility and any shipping costs before ordering.</p>
-<a class="btn" href="https://wa.me/message/OW6W63FGRLMHJ1" rel="noopener noreferrer" target="_blank">Ask About My Live TV Plan on WhatsApp ↗</a>
+<section class="band" id="gold" aria-labelledby="plans-heading">
+<div class="wrap">
+<div class="eyebrow">02 / Live TV pricing</div>
+<h2 id="plans-heading">Two live TV plans. One clear choice.</h2>
+<p class="intro">Choose BIOHAZARD GOLD for live TV, or BIOHAZARD SUPREME for live TV with Premium VOD included. Both plans offer month-to-month pricing.</p>
+<div class="grid two plan-grid">
+<article class="tile plan-card gold-plan">
+<div class="eyebrow">Live TV</div>
+<h3>BIOHAZARD GOLD</h3>
+<p>Live TV service. VOD is not included.</p>
+<div class="plan-price">$20 <span>/ month</span></div>
+<p>Includes 1 simultaneous connection. Each additional connection is $5/month.</p>
+<div class="plan-table-wrap">
+<table class="plan-table">
+<caption>Gold connection pricing</caption>
+<thead><tr><th scope="col">Connections</th><th scope="col">Monthly</th><th scope="col">6 months*</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 connection</th><td>$20</td><td>$100</td></tr>
+<tr><th scope="row">2 connections</th><td>$25</td><td>$125</td></tr>
+<tr><th scope="row">3 connections</th><td>$30</td><td>$150</td></tr>
+<tr><th scope="row">4 connections</th><td>$35</td><td>$175</td></tr>
+<tr><th scope="row">5 connections</th><td>$40</td><td>$200</td></tr>
+</tbody>
+</table>
 </div>
-</div></section>
+<p class="small">*Pay for 5 months, get month 6 free.</p>
+</article>
+<article class="tile plan-card supreme-plan">
+<div class="eyebrow">Live TV + Premium VOD</div>
+<h3>BIOHAZARD SUPREME</h3>
+<p>Premium VOD included with the plan.</p>
+<div class="plan-price">$35 <span>/ month</span></div>
+<p>Includes 3 simultaneous connections. Each additional connection is $10/month.</p>
+<div class="plan-table-wrap">
+<table class="plan-table">
+<caption>Supreme connection pricing</caption>
+<thead><tr><th scope="col">Connections</th><th scope="col">Monthly</th><th scope="col">6 months*</th></tr></thead>
+<tbody>
+<tr><th scope="row">3 connections</th><td>$35</td><td>$175</td></tr>
+<tr><th scope="row">4 connections</th><td>$45</td><td>$225</td></tr>
+<tr><th scope="row">5 connections</th><td>$55</td><td>$275</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small">*Pay for 5 months, get month 6 free.</p>
+</article>
+</div>
+<div class="pricecard plan-calculator">
+<h3>Estimate your plan price</h3>
+<p class="small">Choose a plan and the number of simultaneous connections. Six-month pricing is five monthly payments for six months of service.</p>
+<div class="plan-controls">
+<label for="plan-choice">Live TV plan
+<select id="plan-choice">
+<option value="gold">BIOHAZARD GOLD</option>
+<option value="supreme">BIOHAZARD SUPREME</option>
+</select>
+</label>
+<div role="group" aria-labelledby="connections-label"><span id="connections-label" style="display:block;font-weight:700">Simultaneous connections</span>
+<div class="stepper">
+<button aria-label="Remove one connection" id="minus" type="button">−</button>
+<output aria-live="polite" id="connections">1</output>
+<button aria-label="Add one connection" id="plus" type="button">+</button>
+</div>
+</div>
+</div>
+<p class="small" id="plan-summary">Gold includes live TV only; VOD is not included.</p>
+<div class="prices">
+<div><span class="small">Monthly total</span><strong id="monthly">$20</strong></div>
+<div><span class="small">Six-month prepaid total</span><strong id="six">$100</strong><span class="small">Pay for 5 months, get month 6 free</span></div>
+</div>
+<p class="small">Subscription total only; applicable taxes may be additional. Optional device purchases or setup services are separate.</p>
+<a class="btn" href="https://wa.me/message/OW6W63FGRLMHJ1" id="plan-contact" rel="noopener noreferrer" target="_blank">Ask About My Plan on WhatsApp ↗</a>
+<p class="fine" style="margin-top:15px">Connection counts refer to simultaneous streams. Confirm plan details, device compatibility and availability before ordering.</p>
+</div>
+</div>
+</section>
 <section class="band" id="ondemand"><div class="wrap"><div class="eyebrow">03 / On demand</div><h2>Movie night starts here.</h2><p class="intro">Browse available movies and television series through compatible on-demand apps. Included content and app availability depend on the selected service and device; separate third-party subscriptions may still be required for some content.</p><div class="grid two"><article class="tile"><h3>Movies on your schedule</h3><p>Explore an on-demand library when you're ready to watch.</p></article><article class="tile"><h3>Series worth staying in for</h3><p>Discover television entertainment and watch available episodes at your convenience.</p></article></div></div></section>
 <section class="wrap" id="devices"><div class="eyebrow">04 / Compatibility</div><h2>Watch on devices you love.</h2><p class="intro">We can help you explore setup options for compatible devices. Exact app support varies by model and operating system.</p><div class="chips"><span class="chip">Amazon Fire TV Stick</span><span class="chip">onn. Streaming Devices</span><span class="chip">Android TV &amp; Devices</span><span class="chip">Compatible Apple Devices</span></div><p class="small" style="margin-top:20px">Ask us to confirm your device before purchasing service or setup assistance.</p></section>
 <section class="wrap" id="setup">
@@ -355,21 +435,28 @@
 </section>
 </main>
 <footer><a class="footer-brand" href="#top" aria-label="BiohazardTVUSA — back to top"><img alt="BIOHAZARDTVUSA — BIOHAZARD MEDIA" width="880" height="250" loading="lazy" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNjQwIiBoZWlnaHQ9Ijc1MCIgdmlld0JveD0iMCAzMiA4OCAyNSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9ImxvZ28tdGl0bGUgbG9nby1kZXNjIj4KPHRpdGxlIGlkPSJsb2dvLXRpdGxlIj5CSU9IQVpBUkRUVlVTQSDigJQgQklPSEFaQVJEIE1FRElBPC90aXRsZT4KPGRlc2MgaWQ9ImxvZ28tZGVzYyI+R29sZCB0ZWxldmlzaW9uIGFuZCB3b3JkbWFyayB3aXRoIGEgcmVkIGJpb2hhemFyZCBlbWJsZW0gYW5kIHJlZCBhY2NlbnQgcnVsZSwgb24gYSB0cmFuc3BhcmVudCBiYWNrZ3JvdW5kLjwvZGVzYz4KPCEtLSBTVkcgY3JlYXRlZCB3aXRoIEFycm93LCBieSBRdWl2ZXJBSSAoaHR0cHM6Ly9xdWl2ZXIuYWkpIC0tPgogIDxwYXRoIGQ9Im0yMi4yNCAzNy43aC01LjQ4bDEuOTgtMi44MmMwLjU2LTAuMDQgMC45OC0wLjQ5IDAuOTgtMS4wNCAwLTAuNTktMC40OC0xLjA4LTEuMDktMS4wOC0wLjY3IDAtMS4xNiAwLjU4LTEuMDkgMS4ybC0zLjA5IDMuNzRoLTEuNTRsLTMuMDktMy43NGMwLjA4LTAuNjItMC40Mi0xLjItMS4wOS0xLjItMC42IDAtMS4wOSAwLjQ5LTEuMDkgMS4wOCAwIDAuNTUgMC40MyAxIDAuOTYgMS4wNGwxLjk4IDIuODJoLTYuMjFjLTEuMjggMC0yLjI0IDAuOTctMi4yNCAyLjMxdjExLjA4YzAgMS4zNCAxLjAzIDIuMzMgMi4zMyAyLjMzaDAuMzdsLTAuNTEgMS45NGgxLjc1bDEuMjYtMS45NGgxMi4wOGwxLjI0IDEuOTRoMS42OGwtMC41My0xLjk0aDAuNDRjMS4yOSAwIDIuMzQtMS4wMSAyLjM0LTIuMzN2LTExLjA4YzAtMS4zLTEuMDQtMi4zMS0yLjM0LTIuMzF6IiBmaWxsPSIjMTExMjE3Ii8+CiAgPHBhdGggZD0ibTIyLjI0IDM4LjI5aC02LjQ3bDIuNzYtMy45MmMwLjQyIDAuMDYgMC43Mi0wLjIzIDAuNzItMC41OSAwLTAuMzQtMC4yNi0wLjU5LTAuNjItMC41OS0wLjQ2IDAtMC43NSAwLjQ1LTAuNTcgMC44NmwtMy4zNiA0LjI0aC0xLjk4bC0zLjMzLTQuMjRjMC4xOC0wLjQxLTAuMDktMC44Ni0wLjYxLTAuODYtMC4zNiAwLTAuNjEgMC4yNS0wLjYxIDAuNTkgMCAwLjM2IDAuMjkgMC42NSAwLjY5IDAuNTlsMi44MSAzLjkyaC03LjJjLTEuMDMgMC0xLjc1IDAuNjktMS43NSAxLjcydjExLjA4YzAgMS4wNCAwLjc5IDEuOCAxLjgyIDEuOGgxLjA1bC0wLjUyIDEuOTFoMC43N2wxLjItMS45MWgxMi42M2wxLjE5IDEuOTFoMC43NmwtMC41My0xLjkxaDEuMTVjMS4wMSAwIDEuNzMtMC43NSAxLjczLTEuOHYtMTEuMDhjMC0wLjk5LTAuNzMtMS43Mi0xLjczLTEuNzJ6IiBmaWxsPSIjRTZCRDYyIi8+CiAgPHBhdGggZD0ibTE3LjI5IDM4Ljk4aC0xMi4xMmMtMS4wMSAwLTEuNjUgMC42Ny0xLjY1IDEuNjh2OS43NmMwIDEuMDQgMC42NiAxLjczIDEuNjkgMS43M2gxMi4wNGMxLjAyIDAgMS43My0wLjY5IDEuNzMtMS43M3YtOS43NmMwLTEuMDItMC42Ny0xLjY4LTEuNjktMS42OHoiIGZpbGw9IiMxMTEyMTciLz4KICA8cGF0aCBkPSJtMjIuMjQgMzguNzVoLTIuNnYxMy41MWgyLjZjMC43IDAgMS4yMy0wLjUyIDEuMjMtMS4yNXYtMTEuMDJjMC0wLjczLTAuNTItMS4yNC0xLjIzLTEuMjR6IiBmaWxsPSIjMTExMjE3Ii8+CiAgPGNpcmNsZSBjeD0iMjEuNTciIGN5PSI0MS4yIiByPSIxLjI1NCIgZmlsbD0iI0Y0RDc4RCIvPgogIDxwYXRoIGQ9Im0yMi4yMSA0MC41OWMtMC4wOS0wLjEtMC4yMy0wLjEyLTAuMzEtMC4wNWwtMC45MyAxLjA2Yy0wLjA2IDAuMDctMC4wNCAwLjIgMC4wNSAwLjI5IDAuMDkgMC4wOCAwLjIxIDAuMSAwLjI3IDAuMDNsMC45NS0xLjA2YzAuMDYtMC4wNiAwLjA0LTAuMTgtMC4wMy0wLjI3eiIgZmlsbD0iIzExMTIxNyIvPgogIDxjaXJjbGUgY3g9IjIxLjU3IiBjeT0iNDQuNjkiIHI9IjEuMjIxIiBmaWxsPSIjRDYzODNEIi8+CiAgPHBhdGggZD0ibTIyLjIxIDQ0LjA2Yy0wLjA5LTAuMDktMC4yMi0wLjExLTAuMjgtMC4wNGwtMC45MyAxLjA0Yy0wLjA2IDAuMDYtMC4wNCAwLjE4IDAuMDUgMC4yNiAwLjA4IDAuMDggMC4yIDAuMDkgMC4yNiAwLjAzbDAuOTQtMS4wMmMwLjA3LTAuMDcgMC4wNC0wLjE4LTAuMDQtMC4yN3oiIGZpbGw9IiMxMTEyMTciLz4KICA8cGF0aCBkPSJtMjIuNjggNDguMjFoLTIuMjZjLTAuMTEgMC0wLjE4IDAuMDgtMC4xOCAwLjIxdjAuMDljMCAwLjEyIDAuMDcgMC4yIDAuMTggMC4yaDIuMjZjMC4xMSAwIDAuMTgtMC4wOCAwLjE4LTAuMnYtMC4wOWMwLTAuMTMtMC4wNy0wLjIxLTAuMTgtMC4yMXoiIGZpbGw9IiNFNkJENjIiLz4KICA8cGF0aCBkPSJtMjIuNjggNDkuMzVoLTIuMjZjLTAuMTEgMC0wLjE4IDAuMDgtMC4xOCAwLjIxdjAuMDljMCAwLjEyIDAuMDcgMC4xOSAwLjE4IDAuMTloMi4yNmMwLjExIDAgMC4xOC0wLjA3IDAuMTgtMC4xOXYtMC4wOWMwLTAuMTMtMC4wNy0wLjIxLTAuMTgtMC4yMXoiIGZpbGw9IiNFNkJENjIiLz4KICA8cGF0aCBkPSJtMjIuNjggNTAuNDNoLTIuMjZjLTAuMTEgMC0wLjE4IDAuMDgtMC4xOCAwLjJ2MC4wOWMwIDAuMTIgMC4wNyAwLjE5IDAuMTggMC4xOWgyLjI2YzAuMTEgMCAwLjE4LTAuMDcgMC4xOC0wLjE5di0wLjA5YzAtMC4xMi0wLjA3LTAuMi0wLjE4LTAuMnoiIGZpbGw9IiNFNkJENjIiLz4KICA8cGF0aCBkPSJtMTQuOTcgNDQuMzFjMC41My0yLjAyLTAuNzEtNC4wMS0yLjY1LTQuNDEgMC45OSAwLjM4IDEuNjcgMS4zIDEuNjcgMi40MyAwIDEuNDEtMS4xNCAyLjU2LTIuNDIgMi42OXYwLjQ1YzAuMyAwLjEzIDAuNSAwLjM5IDAuNSAwLjcgMCAwLjEyLTAuMDMgMC4yMS0wLjA2IDAuM2wwLjM0IDAuMTljMC41MS0wLjY1IDEuMzEtMS4wNiAyLjE3LTEuMDYgMS41OCAwIDIuOTUgMS4zOSAyLjc0IDMuMTIgMC43LTEuOTMtMC40My00LjAyLTIuMjktNC40MXoiIGZpbGw9IiNENjM4M0QiLz4KICA8cGF0aCBkPSJtMTMuNzEgNDUuOTRjMC4xNiAxLjA3LTAuNSAxLjk2LTEuMjggMi4yM2wwLjIzIDAuNzFjMS4xOC0wLjQ2IDEuOTktMS43MyAxLjgyLTIuOTdsLTAuNzcgMC4wM3oiIGZpbGw9IiNENjM4M0QiLz4KICA8cGF0aCBkPSJtMTIuMDQgNDYuODFjLTAuMzQgMC4yNi0wLjg5IDAuMjYtMS4yNSAwbC0wLjE1IDAuNDJjMC42IDIuNjQtMi4xOSA0Ljc5LTQuMjMgMi44IDEuMyAxLjUyIDMuODIgMS41MiA1LjAyIDAuMTUgMS4zNiAxLjM3IDMuNzYgMS4zMiA1LjAyLTAuMTUtMi4xOCAxLjcyLTQuOTItMC4xOC00LjIzLTIuOGwtMC4xOC0wLjQyeiIgZmlsbD0iI0Q2MzgzRCIvPgogIDxwYXRoIGQ9Im04LjQ0IDQ1LjkxYy0wLjI1IDEuMyAwLjY2IDIuNTggMS44IDIuOTdsMC4yMy0wLjcxYy0wLjk0LTAuMzktMS4zNS0xLjI0LTEuMzItMi4yMWwtMC43MS0wLjA1eiIgZmlsbD0iI0Q2MzgzRCIvPgogIDxwYXRoIGQ9Im04LjgzIDQyLjM1YzAtMS4xOCAwLjcyLTIuMTMgMS43Ni0yLjQ3LTEuOTggMC4zOC0zLjEzIDIuMzgtMi42OCA0LjM5LTEuOTUgMC40My0yLjkzIDIuNTQtMi4yOSA0LjQ2LTAuMjctMS44MyAxLjA1LTMuMjEgMi42OC0zLjIxIDAuOSAwIDEuNzEgMC40MiAyLjIxIDEuMDRsMC4zNy0wLjIyYy0wLjE5LTAuNDMgMC4wNC0wLjg2IDAuMzgtMC45NXYtMC4zN2MtMS4yOC0wLjE4LTIuNDMtMS4zLTIuNDMtMi42N3oiIGZpbGw9IiNENjM4M0QiLz4KICA8cGF0aCBkPSJtOS42MiA0My44MiAwLjQzIDAuNTdjMC44NC0wLjczIDIuMDgtMC42OCAyLjgxLTAuMDhsMC40NS0wLjU0Yy0xLjAzLTAuODYtMi42OC0wLjc5LTMuNjkgMC4wNXoiIGZpbGw9IiNENjM4M0QiLz4KICA8cGF0aCBkPSJtODQuNzQgMzguMzloLTIuNjFsLTAuODIgNC4yM2MtMC4yMy0wLjYxLTAuODgtMC45Mi0xLjYxLTAuOTJ2LTAuNDVoMS42OXYtMi44NmgtMi45MWMtMC4zOSAwLTAuNzMgMC4xMi0xIDAuMzJ2LTAuMzJoLTYuNzJsLTAuMTMgMC45My0wLjE1LTAuOTNoLTYuNDF2MC4yNmMtMC4yNi0wLjE3LTAuNTgtMC4yNi0wLjk1LTAuMjZoLTMuNDF2MC40M2MtMC4yNy0wLjI3LTAuNjYtMC40My0xLjE3LTAuNDNoLTMuNDN2My45MmwtMC44Mi0zLjkyaC0yLjY5bC0xLjIyIDYuNjZoLTEuMDlsMS42Mi00LjR2LTIuMjZoLTQuNzd2Mi45aDEuNTFsLTEuMTIgMy4yLTEuMjEtNi4xaC0yLjYybC0wLjc1IDQuMnYtNC4yaC01LjE4djAuMzdjLTAuMjctMC4yMy0wLjY0LTAuMzctMS4xMy0wLjM3aC0xLjcxYy0wLjUxIDAtMC45IDAuMTUtMS4xNyAwLjQxdi0wLjQxaC0yLjY4djAuMzhjLTAuMjctMC4yNC0wLjY1LTAuMzgtMS4xNS0wLjM4aC0zLjV2OS43NWgzLjVjMC40NyAwIDAuODYtMC4xNSAxLjE1LTAuNHYwLjRoMi42OHYtMC4zN2MwLjI2IDAuMjMgMC42NSAwLjM3IDEuMTcgMC4zN2gxLjc5YzAuNDUgMCAwLjgxLTAuMTIgMS4wNS0wLjM0djAuMzRoNi45N2wwLjItMS41OSAwLjIyIDEuNTloOC42MmwwLjIxLTEuNjggMC4yMiAxLjY4aDkuOThjMC45NSAwIDEuNjItMC42MyAxLjYyLTEuNTZ2LTUuMjRoMC4xM3Y2LjhoMi44M3YtNi44aDAuMjdsMS4xNSA2LjhoMi41OWwwLjU4LTMuM3YxLjY3YzAgMC45NyAwLjY5IDEuNjMgMS41OCAxLjYzaDEuODVjMC40OSAwIDAuODctMC4xMyAxLjEyLTAuMzZ2MC4zNmgyLjk5YzAuMjcgMCAwLjUxLTAuMDQgMC43MS0wLjEybC0wLjAzIDAuMTJoMi41NGwwLjIxLTEuNzUgMC4yNCAxLjc1aDIuOGwtMS42My05Ljc1em0tNi4wNyA2LjgxaC0xLjE4di0wLjY5YzAuMjYgMC4yIDAuNjUgMC4yNiAxLjE4IDAuMjZ2MC40M3oiIGZpbGw9IiMxMTEyMTciLz4KICA8cGF0aCBkPSJtMjkuNDEgNDMuMTljMC4zNy0wLjE3IDAuNTUtMC41NSAwLjU1LTEuMDh2LTEuOTljMC0wLjc1LTAuMzktMS4xOC0xLjA5LTEuMThoLTIuODJ2OC42aDIuODFjMC43MiAwIDEuMTMtMC40MyAxLjEzLTEuMnYtMi4wNWMwLTAuNjEtMC4xOS0wLjk4LTAuNTgtMS4xem0tMC45NiAyLjQyYzAgMC4wOS0wLjA1IDAuMTQtMC4xMyAwLjE0aC0wLjczdi0xLjY3aDAuNzNjMC4wOCAwIDAuMTMgMC4wNSAwLjEzIDAuMTR2MS4zOXptMC0zLjRjMCAwLjA5LTAuMDUgMC4xMy0wLjEzIDAuMTNoLTAuNzN2LTEuNjVoMC43M2MwLjA4IDAgMC4xMyAwLjA1IDAuMTMgMC4xNHYxLjM4eiIgZmlsbD0iI0U2QkQ2MiIvPgogIDxwYXRoIGQ9Im0zMC42NSAzOC45NHY4LjZoMS41OXYtOC42aC0xLjU5eiIgZmlsbD0iI0U2QkQ2MiIvPgogIDxwYXRoIGQ9Im0zNS41OSAzOC45NGgtMS42NGMtMC43NiAwLTEuMTMgMC4zOS0xLjEzIDEuMTh2Ni4yMmMwIDAuNzggMC4zOCAxLjIgMS4xMiAxLjJoMS42NWMwLjc2IDAgMS4xNC0wLjQgMS4xNC0xLjJ2LTYuMjJjMC0wLjc4LTAuMzgtMS4xOC0xLjE0LTEuMTh6bS0wLjM2IDYuNjVjMCAwLjEtMC4wNSAwLjE1LTAuMTQgMC4xNWgtMC41N2MtMC4wOSAwLTAuMTMtMC4wNS0wLjEzLTAuMTV2LTQuNzZjMC0wLjEgMC4wNC0wLjE1IDAuMTMtMC4xNWgwLjU3YzAuMDkgMCAwLjE0IDAuMDUgMC4xNCAwLjE1djQuNzZ6IiBmaWxsPSIjRTZCRDYyIi8+CiAgPHBhdGggZD0ibTM5Ljc5IDM4Ljk0djMuMzdoLTAuOXYtMy4zN2gtMS41NnY4LjZoMS41NnYtMy40OWgwLjl2My40OWgxLjU2di04LjZoLTEuNTZ6IiBmaWxsPSIjRTZCRDYyIi8+CiAgPHBhdGggZD0ibTQ0Ljg1IDM4Ljk0aC0xLjY4bC0xLjQzIDguNmgxLjU0bDAuNjgtNS40NyAwLjc2IDUuNDdoMS42bC0xLjQ3LTguNnoiIGZpbGw9IiNFNkJENjIiLz4KICA8cGF0aCBkPSJtNDguMzkgNDUuNzYgMS45MS01LjI1di0xLjU3aC0zLjUzdjEuNzVoMS44NWwtMS44NSA1LjE1djEuN2gzLjU1di0xLjc4aC0xLjkzeiIgZmlsbD0iI0U2QkQ2MiIvPgogIDxwYXRoIGQ9Im01My44MiAzOC45NGgtMS42OGwtMS40NiA4LjZoMS41NmwwLjc1LTUuNDcgMC43NiA1LjQ3aDEuNTJsLTEuNDUtOC42eiIgZmlsbD0iI0U2QkQ2MiIvPgogIDxwYXRoIGQ9Im01OC44OSA0NC4wNGMwLjUxLTAuMTMgMC43Ny0wLjUyIDAuNzctMS4xN3YtMi42NGMwLTAuODQtMC4zOC0xLjI5LTEuMTYtMS4yOWgtMi44MXY4LjZoMS41OHYtMy40N2gwLjE0bDAuOTMgMy40N2gxLjQ4bC0wLjkzLTMuNXptLTAuODItMS43NWMwIDAuMDgtMC4wNCAwLjEyLTAuMTIgMC4xMmgtMC43MnYtMS43MmgwLjcyYzAuMDggMCAwLjEyIDAuMDUgMC4xMiAwLjE0djEuNDZ6IiBmaWxsPSIjRTZCRDYyIi8+CiAgPHBhdGggZD0ibTYzLjA1IDM4Ljk0aC0yLjc0djguNmgyLjc0YzAuNzMgMCAxLjEzLTAuMzkgMS4xMy0xLjEzdi02LjI1YzAtMC44MS0wLjM4LTEuMjItMS4xMy0xLjIyem0tMC40NiA2LjY3YzAgMC4wOC0wLjA0IDAuMTMtMC4xMiAwLjEzaC0wLjY2di01LjA2aDAuNjZjMC4wOCAwIDAuMTIgMC4wNCAwLjEyIDAuMTN2NC44eiIgZmlsbD0iI0U2QkQ2MiIvPgogIDxwYXRoIGQ9Im02NC42MiAzOC45NHYxLjc1aDAuOTl2Ni44NWgxLjU4di02Ljg1aDEuMDF2LTEuNzVoLTMuNTh6IiBmaWxsPSIjRTZCRDYyIi8+CiAgPHBhdGggZD0ibTcxLjI1IDM4Ljk0LTAuNzQgNS4yNi0wLjY1LTUuMjZoLTEuNTJsMS4zNCA4LjZoMS42MWwxLjM2LTguNmgtMS40eiIgZmlsbD0iI0U2QkQ2MiIvPgogIDxwYXRoIGQ9Im03NS40NSAzOC45NHY2LjY1YzAgMC4xLTAuMDUgMC4xNS0wLjEzIDAuMTVoLTAuNjRjLTAuMDkgMC0wLjEzLTAuMDUtMC4xMy0wLjE1di02LjY1aC0xLjU5djcuNGMwIDAuNzggMC4zNiAxLjIgMS4wNiAxLjJoMS42NmMwLjc4IDAgMS4xMi0wLjM3IDEuMTItMS4ydi03LjRoLTEuMzV6IiBmaWxsPSIjRTZCRDYyIi8+CiAgPHBhdGggZD0ibTc5LjY5IDQyLjNoLTAuNzZ2LTEuNTZoMS44NnYtMS44aC0yLjE4Yy0wLjc2IDAtMS4xMSAwLjM3LTEuMTEgMS4xNXYyLjljMCAwLjY4IDAuMzMgMSAwLjk4IDFoMC44N3YxLjdoLTEuODZ2MS44NWgyLjJjMC43NiAwIDEuMTItMC4zNyAxLjEyLTEuMTJ2LTIuOTVjMC0wLjc5LTAuMzctMS4xNy0xLjEyLTEuMTd6IiBmaWxsPSIjRTZCRDYyIi8+CiAgPHBhdGggZD0ibTg0LjI4IDM4Ljk0aC0xLjY3bC0xLjUgOC42aDEuNThsMC43OC01LjQ3IDAuNzYgNS40N2gxLjU0bC0xLjQ5LTguNnoiIGZpbGw9IiNFNkJENjIiLz4KICA8cmVjdCB4PSIyNS43MiIgeT0iNDguOTkiIHdpZHRoPSI1OS44OCIgaGVpZ2h0PSIuNjI4OSIgZmlsbD0iI0Q2MzgzRCIgc3Ryb2tlPSIjMTExMjE3IiBzdHJva2Utd2lkdGg9Ii4yNTM5Ii8+CiAgPHBhdGggZD0ibTMwLjQ4IDUxLjk4YzAuMTUtMC4xIDAuMi0wLjI1IDAuMi0wLjQ4di0wLjI2YzAtMC40Ny0wLjI4LTAuNjktMC43OS0wLjY5aC0xLjE0djIuODloMS4xNWMwLjU2IDAgMC44MS0wLjIyIDAuODEtMC42OXYtMC4yOGMwLTAuMjQtMC4wNy0wLjQxLTAuMjMtMC40OXptLTAuNTcgMC42N2MwIDAuMDctMC4wNCAwLjEtMC4xIDAuMWgtMC4yOXYtMC41MmgwLjI5YzAuMDYgMCAwLjEgMC4wNCAwLjEgMC4xdjAuMzJ6bTAtMS4xYzAgMC4wNy0wLjA0IDAuMTEtMC4xIDAuMTFoLTAuMjl2LTAuNDVoMC4yOWMwLjA2IDAgMC4xIDAuMDMgMC4xIDAuMXYwLjI0eiIgZmlsbD0iI0U2QkQ2MiIgc3Ryb2tlPSIjMTExMjE3IiBzdHJva2Utd2lkdGg9Ii4xODk1Ii8+CiAgPHBhdGggZD0ibTMyLjUyIDUwLjU1djIuODloMC44M3YtMi44OWgtMC44M3oiIGZpbGw9IiNFNkJENjIiIHN0cm9rZT0iIzExMTIxNyIgc3Ryb2tlLXdpZHRoPSIuMTg5NSIvPgogIDxwYXRoIGQ9Im0zNi4zMSA1MC41NWgtMC40N2MtMC40NyAwLTAuNzMgMC4yNS0wLjczIDAuNzF2MS40NmMwIDAuNDUgMC4yNyAwLjcyIDAuNzMgMC43MmgwLjQ3YzAuNDcgMCAwLjczLTAuMjUgMC43My0wLjcydi0xLjQ2YzAtMC40Ny0wLjI1LTAuNzEtMC43My0wLjcxem0tMC4wOSAyLjA3YzAgMC4wNy0wLjAzIDAuMS0wLjA5IDAuMWgtMC4xNGMtMC4wNSAwLTAuMDgtMC4wMy0wLjA4LTAuMXYtMS4yNmMwLTAuMDYgMC4wMy0wLjA5IDAuMDgtMC4wOWgwLjE0YzAuMDYgMCAwLjA5IDAuMDMgMC4wOSAwLjA5djEuMjZ6IiBmaWxsPSIjRTZCRDYyIiBzdHJva2U9IiMxMTEyMTciIHN0cm9rZS13aWR0aD0iLjE4OTUiLz4KICA8cGF0aCBkPSJtNDAuMTIgNTAuNTV2MS4wNmgtMC40MnYtMS4wNmgtMC44MnYyLjg5aDAuODJ2LTEuMTRoMC40MnYxLjE0aDAuOHYtMi44OWgtMC44eiIgZmlsbD0iI0U2QkQ2MiIgc3Ryb2tlPSIjMTExMjE3IiBzdHJva2Utd2lkdGg9Ii4xODk1Ii8+CiAgPHBhdGggZD0ibTQ0LjIxIDUwLjU1aC0wLjlsLTAuNzggMi44OWgwLjg3bDAuMS0wLjVoMC41bDAuMSAwLjVoMC44OGwtMC43Ny0yLjg5em0tMC41NSAxLjY5IDAuMTItMC42OCAwLjEyIDAuNjhoLTAuMjR6IiBmaWxsPSIjRTZCRDYyIiBzdHJva2U9IiMxMTEyMTciIHN0cm9rZS13aWR0aD0iLjE4OTUiLz4KICA8cGF0aCBkPSJtNDcuNDYgNTIuNzMgMC45Mi0xLjU1di0wLjYzaC0xLjc3djAuN2gwLjgybC0wLjg4IDEuNTh2MC42MWgxLjg0di0wLjcxaC0wLjkzeiIgZmlsbD0iI0U2QkQ2MiIgc3Ryb2tlPSIjMTExMjE3IiBzdHJva2Utd2lkdGg9Ii4xODk1Ii8+CiAgPHBhdGggZD0ibTUxLjY1IDUwLjU1aC0wLjg5bC0wLjgyIDIuODloMC44OWwwLjA5LTAuNWgwLjUybDAuMDkgMC41aDAuODhsLTAuNzYtMi44OXptLTAuNTYgMS42OSAwLjEyLTAuNjggMC4xMyAwLjY4aC0wLjI1eiIgZmlsbD0iI0U2QkQ2MiIgc3Ryb2tlPSIjMTExMjE3IiBzdHJva2Utd2lkdGg9Ii4xODk1Ii8+CiAgPHBhdGggZD0ibTU1LjgzIDUyLjMxYzAuMTktMC4xIDAuMjgtMC4yOCAwLjI4LTAuNTZ2LTAuNDZjMC0wLjUxLTAuMjUtMC43NC0wLjgtMC43NGgtMS4yMnYyLjg5aDAuODN2LTEuMDdoMC4xbDAuMzUgMS4wN2gwLjg1bC0wLjM5LTEuMTN6bS0wLjU0LTAuNzNjMCAwLjA4LTAuMDMgMC4xMS0wLjEgMC4xMWgtMC4yN3YtMC40OGgwLjI3YzAuMDcgMCAwLjEgMC4wMyAwLjEgMC4xdjAuMjd6IiBmaWxsPSIjRTZCRDYyIiBzdHJva2U9IiMxMTEyMTciIHN0cm9rZS13aWR0aD0iLjE4OTUiLz4KICA8cGF0aCBkPSJtNTkuMTIgNTAuNTVoLTEuMjJ2Mi44OWgxLjIyYzAuNTMgMCAwLjc5LTAuMjMgMC43OS0wLjY5di0xLjQ3YzAtMC40OS0wLjI2LTAuNzMtMC43OS0wLjczem0tMC4wNSAyLjA0YzAgMC4wOC0wLjAzIDAuMTEtMC4xIDAuMTFoLTAuMjN2LTEuNDNoMC4yM2MwLjA3IDAgMC4xIDAuMDMgMC4xIDAuMXYxLjIyeiIgZmlsbD0iI0U2QkQ2MiIgc3Ryb2tlPSIjMTExMjE3IiBzdHJva2Utd2lkdGg9Ii4xODk1Ii8+CiAgPHBhdGggZD0ibTY2Ljg2IDUwLjU1LTAuNTQgMS40LTAuNTItMS40aC0wLjk3djIuODloMC44MnYtMS4zMWwwLjM4IDAuOTloMC41NmwwLjM4LTAuOTl2MS4zMWgwLjh2LTIuODloLTAuOTF6IiBmaWxsPSIjRTZCRDYyIiBzdHJva2U9IiMxMTEyMTciIHN0cm9rZS13aWR0aD0iLjE4OTUiLz4KICA8cGF0aCBkPSJtNzEuMjQgNTEuMjR2LTAuNjloLTEuNzV2Mi44OWgxLjc1di0wLjdoLTAuOTF2LTAuNDdoMC43OXYtMC42NWgtMC43OXYtMC4zOGgwLjkxeiIgZmlsbD0iI0U2QkQ2MiIgc3Ryb2tlPSIjMTExMjE3IiBzdHJva2Utd2lkdGg9Ii4xODk1Ii8+CiAgPHBhdGggZD0ibTc0LjIzIDUwLjU1aC0xLjI1djIuODloMS4yNWMwLjUzIDAgMC44LTAuMjMgMC44LTAuNjl2LTEuNDdjMC0wLjQ5LTAuMjctMC43My0wLjgtMC43M3ptLTAuMDQgMi4wNGMwIDAuMDgtMC4wNCAwLjExLTAuMTEgMC4xMWgtMC4yNnYtMS40M2gwLjI2YzAuMDcgMCAwLjExIDAuMDMgMC4xMSAwLjF2MS4yMnoiIGZpbGw9IiNFNkJENjIiIHN0cm9rZT0iIzExMTIxNyIgc3Ryb2tlLXdpZHRoPSIuMTg5NSIvPgogIDxwYXRoIGQ9Im03Ni44OCA1MC41NXYyLjg5aDAuODR2LTIuODloLTAuODR6IiBmaWxsPSIjRTZCRDYyIiBzdHJva2U9IiMxMTEyMTciIHN0cm9rZS13aWR0aD0iLjE4OTUiLz4KICA8cGF0aCBkPSJtODEuMDQgNTAuNTVoLTAuOWwtMC43NCAyLjg5aDAuODZsMC4wOS0wLjVoMC41MmwwLjA5IDAuNWgwLjg4bC0wLjgtMi44OXptLTAuNTUgMS42OSAwLjEzLTAuNjggMC4xMyAwLjY4aC0wLjI2eiIgZmlsbD0iI0U2QkQ2MiIgc3Ryb2tlPSIjMTExMjE3IiBzdHJva2Utd2lkdGg9Ii4xODk1Ii8+Cjwvc3ZnPg=="/></a>© <span id="year"></span> BiohazardTvUSA Digital Media · <a href="#top">Back to top ↑</a><p style="margin-top:10px">Programming and app availability are subject to change. Brand names are used only to identify device compatibility.</p></footer>
-<script>let n=1;const out=document.getElementById('connections');function update(){out.textContent=n;document.getElementById('monthly').textContent='$'+(20+10*(n-1));document.getElementById('six').textContent='$'+5*(20+10*(n-1));}document.getElementById('minus').onclick=()=>{n=Math.max(1,n-1);update()};document.getElementById('plus').onclick=()=>{n=Math.min(20,n+1);update()};document.getElementById('year').textContent=new Date().getFullYear();const reviewForm=document.getElementById('review-form');const reviewStatus=document.getElementById('review-status');reviewForm.addEventListener('submit',async e=>{e.preventDefault();const submit=reviewForm.querySelector('button[type="submit"]');submit.disabled=true;reviewStatus.textContent='Sending your review for approval…';const payload={name:document.getElementById('review-name').value.trim(),review:document.getElementById('review-text').value.trim(),consent:document.getElementById('review-consent').checked,website:document.getElementById('review-website').value};try{const response=await fetch('/.netlify/functions/reviews',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(payload)});const result=await response.json();if(!response.ok)throw new Error(result.error||'Unable to submit your review.');reviewStatus.textContent=result.message;reviewForm.reset()}catch(error){reviewStatus.textContent=error.message||'Unable to submit your review. Please use the WhatsApp contact button below.'}finally{submit.disabled=false}});async function loadApprovedReviews(){const list=document.getElementById('approved-reviews');try{const response=await fetch('/.netlify/functions/reviews',{headers:{accept:'application/json'}});if(!response.ok)throw new Error('Unavailable');const data=await response.json();if(!data.reviews||!data.reviews.length){const empty=document.createElement('p');empty.className='small';empty.textContent='No approved reviews yet.';list.replaceChildren(empty);return}const items=data.reviews.map(item=>{const card=document.createElement('article');card.className='tile approved-review';const quote=document.createElement('p');quote.className='review-copy';quote.textContent='“'+item.review+'”';const byline=document.createElement('strong');byline.textContent='— '+item.name;card.append(quote,byline);return card});list.replaceChildren(...items)}catch{list.replaceChildren()}}loadApprovedReviews();document.getElementById('copy-review').onclick=async()=>{const link=location.protocol==='file:'?'Review link will be available after publishing.':location.origin+location.pathname+'#reviews';try{await navigator.clipboard.writeText(link);document.getElementById('copy-status').textContent='Copied: '+link}catch{document.getElementById('copy-status').textContent=link}};</script><script>
-(function(){
- const connections=document.getElementById('pkg-connections');
- const term=document.getElementById('pkg-term');
- const total=document.getElementById('pkg-total');
- const breakdown=document.getElementById('pkg-breakdown');
- function update(){
-  const count=Number(connections.value);
-  const monthly=20+10*(count-1);
-  const service=monthly*Number(term.value);
-  total.textContent='$'+service;
-  breakdown.textContent='Live TV: $'+service+(term.value==='5'?' for 6 months prepaid (pay for 5)':' for 1 month')+' · '+count+' simultaneous connection'+(count===1?'':'s');
+<script>document.getElementById('year').textContent=new Date().getFullYear();const reviewForm=document.getElementById('review-form');const reviewStatus=document.getElementById('review-status');reviewForm.addEventListener('submit',async e=>{e.preventDefault();const submit=reviewForm.querySelector('button[type="submit"]');submit.disabled=true;reviewStatus.textContent='Sending your review for approval…';const payload={name:document.getElementById('review-name').value.trim(),review:document.getElementById('review-text').value.trim(),consent:document.getElementById('review-consent').checked,website:document.getElementById('review-website').value};try{const response=await fetch('/.netlify/functions/reviews',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(payload)});const result=await response.json();if(!response.ok)throw new Error(result.error||'Unable to submit your review.');reviewStatus.textContent=result.message;reviewForm.reset()}catch(error){reviewStatus.textContent=error.message||'Unable to submit your review. Please use the WhatsApp contact button below.'}finally{submit.disabled=false}});async function loadApprovedReviews(){const list=document.getElementById('approved-reviews');try{const response=await fetch('/.netlify/functions/reviews',{headers:{accept:'application/json'}});if(!response.ok)throw new Error('Unavailable');const data=await response.json();if(!data.reviews||!data.reviews.length){const empty=document.createElement('p');empty.className='small';empty.textContent='No approved reviews yet.';list.replaceChildren(empty);return}const items=data.reviews.map(item=>{const card=document.createElement('article');card.className='tile approved-review';const quote=document.createElement('p');quote.className='review-copy';quote.textContent='“'+item.review+'”';const byline=document.createElement('strong');byline.textContent='— '+item.name;card.append(quote,byline);return card});list.replaceChildren(...items)}catch{list.replaceChildren()}}loadApprovedReviews();document.getElementById('copy-review').onclick=async()=>{const link=location.protocol==='file:'?'Review link will be available after publishing.':location.origin+location.pathname+'#reviews';try{await navigator.clipboard.writeText(link);document.getElementById('copy-status').textContent='Copied: '+link}catch{document.getElementById('copy-status').textContent=link}};</script><script>
+(() => {
+ let n=1;
+ const plan=document.getElementById('plan-choice');
+ const output=document.getElementById('connections');
+ const monthly=document.getElementById('monthly');
+ const six=document.getElementById('six');
+ const summary=document.getElementById('plan-summary');
+ const minimum=()=>plan.value==='supreme'?3:1;
+ function updatePlan(){
+  n=Math.max(minimum(),Math.min(5,n));
+  const isSupreme=plan.value==='supreme';
+  const total=isSupreme?35+10*(n-3):20+5*(n-1);
+  output.textContent=String(n);
+  monthly.textContent='$'+total;
+  six.textContent='$'+(total*5);
+  summary.textContent=isSupreme?'Supreme includes Premium VOD and 3 simultaneous connections; each additional connection is $10/month.':'Gold includes live TV only; no VOD is included. Each additional connection is $5/month.';
  }
- [connections,term].forEach(x=>x.addEventListener('change',update));
- update();
+ document.getElementById('minus').onclick=()=>{n=Math.max(minimum(),n-1);updatePlan()};
+ document.getElementById('plus').onclick=()=>{n=Math.min(5,n+1);updatePlan()};
+ plan.addEventListener('change',()=>{n=minimum();updatePlan()});
+ updatePlan();
 })();
 </script>
 <script>
